@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSync": "2026-11-29T09:55:45.005Z",
-    "count": 8271
+    "lastSync": "2026-12-01T18:46:41.436Z",
+    "count": 8272
   },
   "data": [
     {
@@ -63224,6 +63224,14 @@
       "callsign": "LZ2NSS",
       "type": "Личен",
       "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1-041",
+      "type": "Слушателски",
+      "class": "",
       "responsible": "",
       "club_name": "",
       "address": ""
