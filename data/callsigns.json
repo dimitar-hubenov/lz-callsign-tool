@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastSync": "2026-12-02T23:57:43.528Z",
-    "count": 8272
+    "lastSync": "2026-12-08T12:53:18.311Z",
+    "count": 8317
   },
   "data": [
     {
@@ -209,14 +209,6 @@
       "type": "Клубен",
       "class": "",
       "responsible": "LZ3GA",
-      "club_name": "ВИТАКОМ ЕООД- РАДИОКЛУБ \"БЪЛГАРСКИ КЛУБ БЛАГОВЕСТНИК\"",
-      "address": "ул. \"Водопад\" № 13, п.к.4300 гр.Карлово, Община: Карлово, Област:Пловдив"
-    },
-    {
-      "callsign": "LZ936BA",
-      "type": "Временен",
-      "class": "",
-      "responsible": "",
       "club_name": "ВИТАКОМ ЕООД- РАДИОКЛУБ \"БЪЛГАРСКИ КЛУБ БЛАГОВЕСТНИК\"",
       "address": "ул. \"Водопад\" № 13, п.к.4300 гр.Карлово, Община: Карлово, Област:Пловдив"
     },
@@ -3264,14 +3256,6 @@
       "callsign": "LZ1SSC",
       "type": "Личен",
       "class": "2",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ1VP",
-      "type": "Личен",
-      "class": "1",
       "responsible": "",
       "club_name": "",
       "address": ""
@@ -10869,14 +10853,6 @@
       "address": ""
     },
     {
-      "callsign": "LZ4GV",
-      "type": "Личен",
-      "class": "1",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
       "callsign": "LZ2RHI",
       "type": "Личен",
       "class": "2",
@@ -17382,14 +17358,6 @@
     },
     {
       "callsign": "LZ1FYT",
-      "type": "Личен",
-      "class": "2",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ1TLT",
       "type": "Личен",
       "class": "2",
       "responsible": "",
@@ -34485,14 +34453,6 @@
       "address": ""
     },
     {
-      "callsign": "LZ5FF",
-      "type": "Личен",
-      "class": "1",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
       "callsign": "LZ1VFM",
       "type": "Личен",
       "class": "1",
@@ -48685,14 +48645,6 @@
       "address": ""
     },
     {
-      "callsign": "LZ1NAX",
-      "type": "Личен",
-      "class": "2",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
       "callsign": "LZ1CCM",
       "type": "Личен",
       "class": "1",
@@ -53510,14 +53462,6 @@
     },
     {
       "callsign": "LZ2MBG",
-      "type": "Личен",
-      "class": "2",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ2PND",
       "type": "Личен",
       "class": "2",
       "responsible": "",
@@ -63117,17 +63061,9 @@
       "address": ""
     },
     {
-      "callsign": "LZ3ARV",
-      "type": "Личен",
-      "class": "2",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
       "callsign": "LZ1BOM",
       "type": "Личен",
-      "class": "2",
+      "class": "1",
       "responsible": "",
       "club_name": "",
       "address": ""
@@ -63135,7 +63071,7 @@
     {
       "callsign": "LZ3MTR",
       "type": "Личен",
-      "class": "2",
+      "class": "1",
       "responsible": "",
       "club_name": "",
       "address": ""
@@ -63485,14 +63421,6 @@
       "address": ""
     },
     {
-      "callsign": "LZ1UQ",
-      "type": "Личен",
-      "class": "1",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
       "callsign": "LZ5RW",
       "type": "Личен",
       "class": "1",
@@ -63503,7 +63431,7 @@
     {
       "callsign": "LZ1SFE",
       "type": "Личен",
-      "class": "2",
+      "class": "1",
       "responsible": "",
       "club_name": "",
       "address": ""
@@ -63581,6 +63509,86 @@
       "address": ""
     },
     {
+      "callsign": "LZ4GV",
+      "type": "Личен",
+      "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3NDY",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1ZZ",
+      "type": "Личен",
+      "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1AVE",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1BMB",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ2AXE",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3BLT",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1RON",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3WFH",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ2GDS",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
       "callsign": "LZ3FT",
       "type": "Личен",
       "class": "1",
@@ -63592,6 +63600,238 @@
       "callsign": "LZ1RTT",
       "type": "Личен",
       "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1GBA",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1GCL",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1AFJ",
+      "type": "Личен",
+      "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1NEX",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3DSN",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ2ZOE",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1PMO",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3MZA",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1MOS",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3TRI",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1OPB",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3IDD",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3IDR",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3IK",
+      "type": "Личен",
+      "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3AEK",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3VKG",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3OZY",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3LKB",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3BBP",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1OLE",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3FRA",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3LAZ",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3LVS",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3SUM",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1LSK",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1APM",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1MMR",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3NVK",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3RAY",
+      "type": "Личен",
+      "class": "2",
       "responsible": "",
       "club_name": "",
       "address": ""
@@ -63672,6 +63912,22 @@
       "callsign": "LZ1ZU",
       "type": "Личен",
       "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3RAK",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3ETC",
+      "type": "Личен",
+      "class": "2",
       "responsible": "",
       "club_name": "",
       "address": ""
@@ -64533,78 +64789,6 @@
       "address": ""
     },
     {
-      "callsign": "LZ0FOR",
-      "type": "Радиофар",
-      "class": "1",
-      "responsible": "LZ1GHT",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ0SLV",
-      "type": "Ретранслатор",
-      "class": "1",
-      "responsible": "LZ1KQ",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ0TWO",
-      "type": "Радиофар",
-      "class": "1",
-      "responsible": "LZ1GHT",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ0SHF",
-      "type": "Радиофар",
-      "class": "1",
-      "responsible": "LZ1GHT",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ9X",
-      "type": "Временен",
-      "class": "1",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ1GHT",
-      "type": "Личен",
-      "class": "1",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ0UKW",
-      "type": "Радиофар",
-      "class": "1",
-      "responsible": "LZ1GHT",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ0SLU",
-      "type": "Ретранслатор",
-      "class": "1",
-      "responsible": "LZ1KQ",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ0SIX",
-      "type": "Радиофар",
-      "class": "1",
-      "responsible": "LZ1GHT",
-      "club_name": "",
-      "address": ""
-    },
-    {
       "callsign": "LZ1RS",
       "type": "Личен",
       "class": "1",
@@ -65391,7 +65575,7 @@
     {
       "callsign": "LZ3MGX",
       "type": "Личен",
-      "class": "2",
+      "class": "1",
       "responsible": "",
       "club_name": "",
       "address": ""
@@ -65454,6 +65638,134 @@
     },
     {
       "callsign": "LZ1TYF",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ5FF",
+      "type": "Личен",
+      "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3DAV",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3SPG",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ0FOR",
+      "type": "Радиофар",
+      "class": "1",
+      "responsible": "LZ1GHT",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ0SLV",
+      "type": "Ретранслатор",
+      "class": "1",
+      "responsible": "LZ1KQ",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ0TWO",
+      "type": "Радиофар",
+      "class": "1",
+      "responsible": "LZ1GHT",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ0SHF",
+      "type": "Радиофар",
+      "class": "1",
+      "responsible": "LZ1GHT",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ9X",
+      "type": "Временен",
+      "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1GHT",
+      "type": "Личен",
+      "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ0UKW",
+      "type": "Радиофар",
+      "class": "1",
+      "responsible": "LZ1GHT",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ0SLU",
+      "type": "Ретранслатор",
+      "class": "1",
+      "responsible": "LZ1KQ",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ0SIX",
+      "type": "Радиофар",
+      "class": "1",
+      "responsible": "LZ1GHT",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ2PND",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1UQ",
+      "type": "Личен",
+      "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1VP",
+      "type": "Личен",
+      "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1TLT",
       "type": "Личен",
       "class": "2",
       "responsible": "",
@@ -66023,7 +66335,7 @@
     {
       "callsign": "LZ3BBB",
       "type": "Личен",
-      "class": "2",
+      "class": "1",
       "responsible": "",
       "club_name": "",
       "address": ""
@@ -66046,6 +66358,38 @@
     },
     {
       "callsign": "LZ1VIA",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3TPN",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ4TOR",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1XHH",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1HBO",
       "type": "Личен",
       "class": "2",
       "responsible": "",
@@ -66101,6 +66445,30 @@
       "address": ""
     },
     {
+      "callsign": "LZ1JLI",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ2YAP",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1NAX",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
       "callsign": "LZ1WER",
       "type": "Личен",
       "class": "2",
@@ -66110,14 +66478,6 @@
     },
     {
       "callsign": "LZ1RAH",
-      "type": "Личен",
-      "class": "2",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ3IKK",
       "type": "Личен",
       "class": "2",
       "responsible": "",
