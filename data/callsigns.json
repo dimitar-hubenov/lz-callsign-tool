@@ -1,6 +1,6 @@
 {
   "meta": {
-    "lastSync": "2026-12-23T08:24:59.057Z",
+    "lastSync": "2026-12-25T08:40:16.319Z",
     "count": 8326
   },
   "data": [
@@ -7933,14 +7933,6 @@
       "address": ""
     },
     {
-      "callsign": "LZ1VLY",
-      "type": "Личен",
-      "class": "2",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
       "callsign": "LZ1ZY",
       "type": "Личен",
       "class": "1",
@@ -8846,14 +8838,6 @@
     },
     {
       "callsign": "LZ1GPK",
-      "type": "Личен",
-      "class": "1",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ1WTA",
       "type": "Личен",
       "class": "1",
       "responsible": "",
@@ -25230,14 +25214,6 @@
     },
     {
       "callsign": "LZ2GRA",
-      "type": "Личен",
-      "class": "2",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ1ELT",
       "type": "Личен",
       "class": "2",
       "responsible": "",
@@ -45733,14 +45709,6 @@
       "address": ""
     },
     {
-      "callsign": "LZ1ZLL",
-      "type": "Личен",
-      "class": "2",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
       "callsign": "LZ1AUD",
       "type": "Личен",
       "class": "1",
@@ -49504,54 +49472,6 @@
       "callsign": "LZ1ACS",
       "type": "Личен",
       "class": "2",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ0VVU",
-      "type": "Радиофар",
-      "class": "1",
-      "responsible": "LZ1NY",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ1NY",
-      "type": "Личен",
-      "class": "1",
-      "responsible": "",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ0DLS",
-      "type": "Радиофар",
-      "class": "1",
-      "responsible": "LZ1NY",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ0SKY",
-      "type": "Радиофар",
-      "class": "1",
-      "responsible": "LZ1NY",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ0VVV",
-      "type": "Радиофар",
-      "class": "1",
-      "responsible": "LZ1NY",
-      "club_name": "",
-      "address": ""
-    },
-    {
-      "callsign": "LZ3V",
-      "type": "Временен",
-      "class": "1",
       "responsible": "",
       "club_name": "",
       "address": ""
@@ -63125,6 +63045,22 @@
       "address": ""
     },
     {
+      "callsign": "LZ1ZLL",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1ELT",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
       "callsign": "LZ2LC",
       "type": "Личен",
       "class": "1",
@@ -63806,6 +63742,14 @@
     },
     {
       "callsign": "LZ1NIM",
+      "type": "Личен",
+      "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1WTA",
       "type": "Личен",
       "class": "1",
       "responsible": "",
@@ -64853,6 +64797,14 @@
       "address": ""
     },
     {
+      "callsign": "LZ1VLY",
+      "type": "Личен",
+      "class": "2",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
       "callsign": "LZ5DY",
       "type": "Личен",
       "class": "1",
@@ -64863,6 +64815,54 @@
     {
       "callsign": "LZ3GB",
       "type": "Личен",
+      "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ0VVU",
+      "type": "Радиофар",
+      "class": "1",
+      "responsible": "LZ1NY",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ1NY",
+      "type": "Личен",
+      "class": "1",
+      "responsible": "",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ0SKY",
+      "type": "Радиофар",
+      "class": "1",
+      "responsible": "LZ1NY",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ0VVV",
+      "type": "Радиофар",
+      "class": "1",
+      "responsible": "LZ1NY",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ0DLS",
+      "type": "Радиофар",
+      "class": "1",
+      "responsible": "LZ1NY",
+      "club_name": "",
+      "address": ""
+    },
+    {
+      "callsign": "LZ3V",
+      "type": "Временен",
       "class": "1",
       "responsible": "",
       "club_name": "",
